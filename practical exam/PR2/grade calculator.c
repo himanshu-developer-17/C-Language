@@ -1,6 +1,4 @@
-
 #include<stdio.h>
-#include<conio.h>
 
 void main()
 {
@@ -63,6 +61,4 @@ void main()
             printf("Please try again next time");
         }
     }
-
-    getch();
 }
