@@ -8,7 +8,12 @@ void main()
     char grade;
 
     printf("Enter your score : ");
-    scanf("%f",&score);
+
+    if(scanf("%f",&score) != 1)
+    {
+        printf("Invalid Input! Please enter numbers only.");
+        return;
+    }
 
     if(score < 0 || score > 100)
     {
@@ -21,7 +26,7 @@ void main()
               :(score>=41 && score<=60)? 'C'
               :(score>=33 && score<=40)? 'D' : 'F';
 
-        printf("Your grade IS : %c. ",grade);
+        printf("Your grade is %c. ",grade);
 
         switch(grade)
         {
@@ -58,4 +63,6 @@ void main()
             printf("Please try again next time");
         }
     }
+
+    getch();
 }
