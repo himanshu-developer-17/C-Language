@@ -1,16 +1,22 @@
 #include <stdio.h>
 
-int main()
+void main()
 {
-    int num, first, last;
+    int num, count = 0;
 
-    printf("Enter number: ");
+    printf("Enter num: ");
     scanf("%d", &num);//123
 
-    last = num % 10;// 3
+    do
+    {
+    	count++; //1
+    	
+        num = num / 10;// 1234/10=123
 
-    for(first = num; first >= 10; first /= 10);// first=12  12>=10 12/10=1
 
-    printf("Sum = %d", first + last);
+    } while(num != 0);
+
+    printf("Total number of digit : %d", count);
+
 
 }
