@@ -16,7 +16,7 @@ void main()
 
     } while(num != 0);
 
-    printf("output %d", count);
+    printf("The sum of the first and the last digit : %d", count);
 
 
 }
