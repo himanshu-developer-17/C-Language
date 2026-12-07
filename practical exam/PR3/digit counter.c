@@ -9,14 +9,14 @@ void main()
 
     do
     {
-    	count++; 
+    	count++; //1
     	
         num = num / 10;// 1234/10=123
 
 
     } while(num != 0);
 
-    printf("The sum of the first and the last digit : %d", count);
+    printf("Total number of digit : %d", count);
 
 
 }
