@@ -2,21 +2,18 @@
 
 void main()
 {
-    int num, count = 0;
+    double num;
+    int count = 0;
 
     printf("Enter num: ");
-    scanf("%d", &num);//123
+    scanf("%lf", &num);//8905
 
     do
     {
-    	count++; //1
-    	
-        num = num / 10;// 1234/10=123
+    	count++;//1 , 2 , 3 , 4
+        num = num / 10; //8905/10=890 890/10=89 89/10=8 8/10=0 
+        
+    } while(num >= 1);
 
-
-    } while(num != 0);
-
-    printf("Total number of digit : %d", count);
-
-
+    printf("Total number of digit: %d", count);
 }
