@@ -6,10 +6,10 @@ void main()
 
 	float sum=0;
     float avg;
-	int a[n];
+	
     printf("Enter array size: ");
     scanf("%d", &n);
-	
+	int a[n];
     for(i=0; i<n; i++)
     {
         printf("Enter element: ");
