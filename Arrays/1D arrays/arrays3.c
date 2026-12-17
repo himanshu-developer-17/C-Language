@@ -2,15 +2,14 @@
 
 void main()
 {
-    int a[100], n, i;
-    
-    
+    int n, i;
+
 	float sum=0;
     float avg;
-
+	int a[n];
     printf("Enter array size: ");
     scanf("%d", &n);
-
+	
     for(i=0; i<n; i++)
     {
         printf("Enter element: ");
